@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 202" width="900" height="202" role="img" aria-label="What one helm command sets up: ConfigMap, Secret, RBAC, PVC, NetworkPolicy, Ingress, Probes, Sidecar, Job and CronJob" xmlns:c2pa="http://c2pa.org/manifest">
+  <style>
+    :root { --fg:#1f2328; --mut:#6e7781; --line:#d0d7de; --edge:#c3cbd3; --acc:#c2790c; --ok:#1a7f37; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fg:#f0f6fc; --mut:#9198a1; --line:#30363d; --edge:#3d444d; --acc:#e8a84f; --ok:#3fb950; }
+    }
+    text  { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .title { font-size: 44px; font-weight: 700; fill: var(--fg); letter-spacing: -0.8px; }
+    .tag   { font-size: 15px; fill: var(--mut); }
+    .rule  { stroke: var(--line); stroke-width: 1; }
+    .link  { stroke: var(--edge); stroke-width: 2; fill: none; stroke-linecap: round; }
+    .belt  { stroke: var(--edge); stroke-width: 2; stroke-dasharray: 2 8; fill: none; }
+    .arch  { fill: none; stroke: var(--edge); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .archo { fill: none; stroke: var(--ok); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .archf { fill: none; stroke: var(--acc); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .t     { font-size: 13px; font-weight: 600; fill: var(--fg); text-anchor: middle; }
+    .s     { font-size: 10px; fill: var(--mut); text-anchor: middle; }
+    .code  { font-size: 10px; fill: var(--mut); }
+    .ringo { fill: none; stroke: var(--ok); stroke-width: 1.5; }
+    .ringa { fill: none; stroke: var(--acc); stroke-width: 1.5; }
+    .tickp { fill: none; stroke: var(--ok); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .crossp { fill: none; stroke: var(--acc); stroke-width: 2; stroke-linecap: round; }
+    .box   { fill: none; stroke: var(--mut); stroke-width: 1.6; }
+    .boxf  { fill: none; stroke: var(--acc); stroke-width: 1.8; }
+    .rib   { stroke: var(--mut); stroke-width: 1.2; opacity: .5; }
+    .tagc  { fill: var(--ok); }
+    .pill  { fill: none; stroke: var(--edge); stroke-width: 1.2; }
+    .pillo { fill: none; stroke: var(--ok); stroke-width: 1.5; }
+    .sq    { fill: none; stroke: var(--edge); stroke-width: 1.2; }
+    .sqg   { fill: var(--ok); fill-opacity: .85; }
+    .runt  { font-size: 11px; fill: var(--ok); }
+    .okdot { fill: var(--ok); }
+    .cap   { font-size: 13px; fill: var(--fg); }
+    .cmd   { font-size: 12px; fill: var(--mut); }
+    .lit   { stroke: var(--ok); stroke-width: 2; fill: none; stroke-linecap: round; }
+    .tileon { fill: var(--ok); fill-opacity: .08; stroke: var(--ok); stroke-width: 1.5; }
+    .tn    { font-size: 13px; font-weight: 600; fill: var(--fg); }
+    .ts    { font-size: 10.5px; fill: var(--mut); }
+  </style>
+  <text class="cmd mono" x="48" y="28">helm upgrade --install audit-release helm-chart/ --wait</text>
+  <circle class="okdot" cx="770" cy="24" r="4" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6;0.63;0.88;0.91;1" dur="10s" repeatCount="indefinite"/></circle>
+  <text class="runt mono" x="782" y="28" opacity="0">all ready<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6;0.63;0.88;0.91;1" dur="10s" repeatCount="indefinite"/></text>
+  <line class="link" x1="48" y1="42" x2="852" y2="42"/>
+  <line class="lit" x1="48" y1="42" x2="48" y2="42">
+    <animate attributeName="x2" values="48;48;852;852;48;48" keyTimes="0;0.08;0.58;0.9;0.901;1" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.86;0.9;0.985;1" dur="10s" repeatCount="indefinite"/>
+  </line>
+  <rect class="pill" x="48" y="60" width="152" height="58" rx="10"/>
+  <rect class="tileon" x="48" y="60" width="152" height="58" rx="10" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.08;0.105;0.86;0.9;1" dur="10s" repeatCount="indefinite"/></rect>
+  <text class="tn" x="62" y="85">ConfigMap</text>
+  <text class="ts" x="62" y="103">settings</text>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.095;0.12;0.86;0.9;1" dur="10s" repeatCount="indefinite"/><circle class="ringo" cx="182" cy="77" r="7"/><path class="tickp" d="M179 77 l2.5 3 l5 -6"/></g>
+  <rect class="pill" x="211" y="60" width="152" height="58" rx="10"/>
+  <rect class="tileon" x="211" y="60" width="152" height="58" rx="10" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.13;0.155;0.86;0.9;1" dur="10s" repeatCount="indefinite"/></rect>
+  <text class="tn" x="225" y="85">Secret</text>
+  <text class="ts" x="225" y="103">credentials</text>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.145;0.17;0.86;0.9;1" dur="10s" repeatCount="indefinite"/><circle class="ringo" cx="345" cy="77" r="7"/><path class="tickp" d="M342 77 l2.5 3 l5 -6"/></g>
+  <rect class="pill" x="374" y="60" width="152" height="58" rx="10"/>
+  <rect class="tileon" x="374" y="60" width="152" height="58" rx="10" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.18;0.205;0.86;0.9;1" dur="10s" repeatCount="indefinite"/></rect>
+  <text class="tn" x="388" y="85">RBAC</text>
+  <text class="ts" x="388" y="103">least privilege</text>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.195;0.22;0.86;0.9;1" dur="10s" repeatCount="indefinite"/><circle class="ringo" cx="508" cy="77" r="7"/><path class="tickp" d="M505 77 l2.5 3 l5 -6"/></g>
+  <rect class="pill" x="537" y="60" width="152" height="58" rx="10"/>
+  <rect class="tileon" x="537" y="60" width="152" height="58" rx="10" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.23;0.255;0.86;0.9;1" dur="10s" repeatCount="indefinite"/></rect>
+  <text class="tn" x="551" y="85">PVC</text>
+  <text class="ts" x="551" y="103">notes survive restarts</text>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.245;0.27;0.86;0.9;1" dur="10s" repeatCount="indefinite"/><circle class="ringo" cx="671" cy="77" r="7"/><path class="tickp" d="M668 77 l2.5 3 l5 -6"/></g>
+  <rect class="pill" x="700" y="60" width="152" height="58" rx="10"/>
+  <rect class="tileon" x="700" y="60" width="152" height="58" rx="10" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.305;0.86;0.9;1" dur="10s" repeatCount="indefinite"/></rect>
+  <text class="tn" x="714" y="85">NetworkPolicy</text>
+  <text class="ts" x="714" y="103">only Ingress gets in</text>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.295;0.32;0.86;0.9;1" dur="10s" repeatCount="indefinite"/><circle class="ringo" cx="834" cy="77" r="7"/><path class="tickp" d="M831 77 l2.5 3 l5 -6"/></g>
+  <rect class="pill" x="48" y="130" width="152" height="58" rx="10"/>
+  <rect class="tileon" x="48" y="130" width="152" height="58" rx="10" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.355;0.86;0.9;1" dur="10s" repeatCount="indefinite"/></rect>
+  <text class="tn" x="62" y="155">Ingress</text>
+  <text class="ts" x="62" y="173">the front door</text>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.345;0.37;0.86;0.9;1" dur="10s" repeatCount="indefinite"/><circle class="ringo" cx="182" cy="147" r="7"/><path class="tickp" d="M179 147 l2.5 3 l5 -6"/></g>
+  <rect class="pill" x="211" y="130" width="152" height="58" rx="10"/>
+  <rect class="tileon" x="211" y="130" width="152" height="58" rx="10" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.38;0.405;0.86;0.9;1" dur="10s" repeatCount="indefinite"/></rect>
+  <text class="tn" x="225" y="155">Probes</text>
+  <text class="ts" x="225" y="173">restart if unhealthy</text>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.395;0.42;0.86;0.9;1" dur="10s" repeatCount="indefinite"/><circle class="ringo" cx="345" cy="147" r="7"/><path class="tickp" d="M342 147 l2.5 3 l5 -6"/></g>
+  <rect class="pill" x="374" y="130" width="152" height="58" rx="10"/>
+  <rect class="tileon" x="374" y="130" width="152" height="58" rx="10" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.43;0.455;0.86;0.9;1" dur="10s" repeatCount="indefinite"/></rect>
+  <text class="tn" x="388" y="155">Sidecar</text>
+  <text class="ts" x="388" y="173">watches the logs</text>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.445;0.47;0.86;0.9;1" dur="10s" repeatCount="indefinite"/><circle class="ringo" cx="508" cy="147" r="7"/><path class="tickp" d="M505 147 l2.5 3 l5 -6"/></g>
+  <rect class="pill" x="537" y="130" width="152" height="58" rx="10"/>
+  <rect class="tileon" x="537" y="130" width="152" height="58" rx="10" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.48;0.505;0.86;0.9;1" dur="10s" repeatCount="indefinite"/></rect>
+  <text class="tn" x="551" y="155">Job</text>
+  <text class="ts" x="551" y="173">creates the first note</text>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.495;0.52;0.86;0.9;1" dur="10s" repeatCount="indefinite"/><circle class="ringo" cx="671" cy="147" r="7"/><path class="tickp" d="M668 147 l2.5 3 l5 -6"/></g>
+  <rect class="pill" x="700" y="130" width="152" height="58" rx="10"/>
+  <rect class="tileon" x="700" y="130" width="152" height="58" rx="10" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.53;0.555;0.86;0.9;1" dur="10s" repeatCount="indefinite"/></rect>
+  <text class="tn" x="714" y="155">CronJob</text>
+  <text class="ts" x="714" y="173">checks every minute</text>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.545;0.57;0.86;0.9;1" dur="10s" repeatCount="indefinite"/><circle class="ringo" cx="834" cy="147" r="7"/><path class="tickp" d="M831 147 l2.5 3 l5 -6"/></g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkNjNhNjVlYS1lMDg3LTQ0ODMtYThlNy03Y2ZiNDY1ZGU5NjkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKU5NVb3A7ssZpbpKNPO/JcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkZTE3MmI5Ny0xNWRiLTQ0ZGItYjhmMy0xMDAzMzkxMzdhNDFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo9FbeHfxakwrIRFL3iTqKjwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg+KE7CyHmo71k69L2wVsd26u9jqG4tSPIAFArIfF9BAikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaB6dIUSyd0/LdXMnkJRgej4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINCTVprO0wXuwv/qFMUBtcgpzI5A5zBedvitaQALtgYRZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSfBZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQ2M2E2NWVhLWUwODctNDQ4My1hOGU3LTdjZmI0NjVkZTk2OS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQ4ZjM5NmIwLTc3YzMtNGZmZi05MTAzLTJkMDU0Mzg3NzZjZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD4oTsLIeajvWTr0vbBWx3bq72Oobi1I8gAUCsh8X0ECKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggza9k9/uP+gqzFTzYxntwnVRCTom+KhyHwCebRmf5xWqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggZ0mJnLDY6tK5JYul2EBoI925T+YBdWq5x/Rh/pjs2jF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQD7EX6k9YpM2X8I55I5eMtM9BDI5Iz0pZNldgB4PNeg4dsAFAiGHvLmJVnhNKXxoaJJka1VjDoNg3s8OxQkW+lY=</c2pa:manifest></metadata></svg>
